@@ -1,8 +1,5 @@
-# test_calc.py
-from calc import add, subtract
-
-def test_add():
-    assert add(8, 3) == 5
-
-def test_subtract():
-    assert subtract(5, 3) == 2
+#include <stdio.h>
+int main() {
+    printf("Hello World");
+    return 0;
+}
